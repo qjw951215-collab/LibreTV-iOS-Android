@@ -22,6 +22,10 @@ https://raw.githubusercontent.com/haojun19980728-prog/libretv-source-list/main/l
 
 **开放电影示例（3 部）**：[订阅 JSON](https://raw.githubusercontent.com/qjw951215-collab/LibreTV-iOS/main/sources/open-sources.json) · [仓库文件](sources/open-sources.json)
 
+```text
+https://raw.githubusercontent.com/qjw951215-collab/LibreTV-iOS/main/sources/open-sources.json
+```
+
 ## 1.2.1 · 加载提速
 
 - 首次连接仍需要验证服务器登录。已启用片源的首页与分类片库按服务器、片源和分类隔离缓存第一页及分页游标；10 分钟内直接复用，过期缓存最多保留 7 天并后台刷新。
