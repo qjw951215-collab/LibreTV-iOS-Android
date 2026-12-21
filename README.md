@@ -1,5 +1,7 @@
 # LibreTV iOS · 原生 iPhone / iPad 视频播放器
 
+[项目与订阅总目录](https://github.com/qjw951215-collab/OpenClash-Loon-Rules#项目与订阅总目录) / 独立应用 · iOS
+
 适用于 iOS / iPadOS 16 及以上。连接自建 LibreTV HTTPS 服务，即可浏览点播片库、管理 JSON 订阅、跨源搜索和续播。仅使用有权访问的片源。
 
 Native SwiftUI and AVPlayer client for self-hosted LibreTV on iPhone and iPad, with VOD browsing, source subscriptions, multi-source search, and resume playback.
